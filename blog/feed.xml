@@ -5,7 +5,47 @@
     <link>https://nl.beequation.com/blog/</link>
     <description>Nieuws, rekenideeën en nieuwe gidsen van Beequation.</description>
     <language>nl</language>
-    <lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 04 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://nl.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Twee getallen van twee cijfers uit je hoofd vermenigvuldigen</title>
+      <link>https://nl.beequation.com/learn/multiply-two-digit-numbers-mentally.html?utm_source=rss</link>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Leer twee getallen van twee cijfers uit je hoofd vermenigvuldigen. Vier rekenstrategieën, uitgewerkte voorbeelden en acht oefensommen met antwoorden.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://nl.beequation.com/learn/multiply-two-digit-numbers-mentally.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Klaar met rekenen? Rekenpuzzels voor groep 3–8 met antwoorden</title>
+      <link>https://nl.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Zes rekenpuzzels voor leerlingen die eerder klaar zijn, van groep 3 tot en met 8. Met kopieerbare kaarten, hulpvragen, verdieping en uitgewerkte antwoorden.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://nl.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Gratis toegankelijke rekenwerkbladen: grote letters en braille</title>
+      <link>https://nl.beequation.com/learn/accessible-maths-worksheets.html?utm_source=rss</link>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Kies gratis rekenwerkbladen in grote letters, Easy Read, Nederlands braille of EPUB 3. Met uitleg over printen, zwelpapier en oefenen met antwoorden.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://nl.beequation.com/learn/accessible-maths-worksheets.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Sneller hoofdrekenen: methodes en oefeningen voor volwassenen</title>
+      <link>https://nl.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Oefen hoofdrekenen met rijgen, splitsen en compenseren. Met uitgewerkte voorbeelden, tien sommen met antwoorden en een dagelijkse oefening van vijf minuten.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://nl.beequation.com/learn/get-faster-at-mental-maths.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
   </channel>
 </rss>
